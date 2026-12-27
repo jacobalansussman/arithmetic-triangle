@@ -1,6 +1,6 @@
 # Publication guide
 
-Prepared 27 December 2026. The manuscript and the two registry targets have different scopes. No identifier or acceptance is claimed here.
+Prepared 27 December 2026. Both registries should check the full theorem and its sign examples. Neither has accepted the result.
 
 ## Hexagon
 
@@ -34,20 +34,10 @@ Jacob Sussman directed the project. OpenAI’s ChatGPT contributed substantially
 
 Searches for synthetic arithmetic cohomology, triangle seams, the forest formula, ordered trace corrections and mixed-difference rigidity in web and paper indexes did not locate a separate prior derivation of the stated arithmetic formula. Public search results for the registries were also checked. Two days separate the source release and this review. Indexing delays, unindexed work and independent solutions are possible. The elementary induction for the abstract lemma could have other formulations. We make no priority claim for it.
 
-## Palomar
+## Full verification on both platforms
 
-[Submission page](https://submit.palomar-registry.org/) · [Policy](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md) · [Toolchains](https://github.com/PalomarRegistry/PalomarSubmission/blob/main/toolchains.json)
+The sole submission target is [ArithmeticTriangle.full](full/FullChallenge.lean). Review the [solution](full/FullSolution.lean), the [local checks and port instructions](full/README.md) and the [platform requirements](full/Platforms.md). Both the statement and its proof use OpenAI’s original synthetic arithmetic definitions. The claim includes Theorem 1.1 and Corollary 1.2, with the same system hypotheses as the paper.
 
-The [project metadata](registry/formalization.yaml) passed the v0.4 schema check. It lists Jacob Sussman as author and responsible maintainer. The declared SPDX identifier, `Apache-2.0`, matches the [repository license](LICENSE).
+The old `registry/` and `prove2me/` directories are local regression tests of Lemma 4.3. Do not submit either as a standalone entry for this project. In particular, the existing `registry/comparator.json` selects only the lemma. The full comparison template is [here](full/comparator.json.in).
 
-The entry title is **One-sided rigidity for ordered mixed differences**. Use the full public commit hash, the project directory `registry`, the repository-relative configuration `registry/comparator.json`, and the metadata file `registry/formalization.yaml`. The statement is `Triangle.rigidity` (Lemma 4.3). A maintainer completes GitHub authentication and the author declaration. Review the automated report before final registration.
-
-The Challenge dependency rule excludes OpenAI's project modules. The minimum listed version at preparation was 4.35.0-rc2. The arithmetic checkout is 4.34.1. Simply changing its toolchain string or moving the arithmetic assumptions into an opaque definition would not resolve these issues. Keep the larger result linked as independent evidence. The registry guide gives the local test commands.
-
-## Prove2Me
-
-[Proof format](https://prove2.me/references/prove.md) · [Project guidance](https://prove2.me/references/upload_full_project.md)
-
-Use [theorem.json](prove2me/theorem.json) and [solution.lean](prove2me/solution.lean) for the same abstract lemma, with the environment given in the JSON. Search for an existing matching target before creating one. Check that the service still lists that environment. The target name, imports, statement and proof are prepared separately. Record a verification ID only after a passing server verdict.
-
-The complete arithmetic proof depends on the pinned OpenAI library, including 1,082 Lean source files in the transitive import set. A full platform import would require a compatible environment, a port of the participating dependencies and separate verification on the service. The uploaded lemma alone would not certify Theorem 1.1 or Corollary 1.2.
+Before releasing any entry, pin the accepted dependency versions, rerun the whole proof and compare the final public statement with the native target. A server verdict must identify that same statement and its accepted proof. Record the public ID and checked revision only after the service returns them.

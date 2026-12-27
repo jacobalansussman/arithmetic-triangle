@@ -2,7 +2,7 @@
 
 [Theorem file](Arithmetic.lean) · [Axioms](../checks/modular-axioms.txt) · [Kernel replay](../checks/modular-replay.txt) · [Paper](../paper/Arithmetic-Triangle.pdf)
 
-The main declaration is **`SACPlus.normalizedTriangle`**. Give it any of OpenAI’s normalized synthetic systems on `Fin 3` and any divisor. It computes the Euler characteristic with all three seams present. The input type is the same `Synthetic.System W 1 I` used in [OpenAI’s main theorem](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P2/Synthetic/Main.lean), with $I=\mathrm{Fin}\,3$. The separate construction of systems is upstream. This project proves a universal formula for the systems.
+For both registries, use [ArithmeticTriangle.full](../full/README.md). The normalized formula in this directory is **`SACPlus.normalizedTriangle`**. Give it any of OpenAI’s normalized synthetic systems on `Fin 3` and any divisor. It computes the Euler characteristic with all three seams present. The input type is the same `Synthetic.System W 1 I` used in [OpenAI’s main theorem](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P2/Synthetic/Main.lean), with $I=\mathrm{Fin}\,3$. The separate construction of systems is upstream. This project proves a universal formula for the systems.
 
 ## What the statements mean
 

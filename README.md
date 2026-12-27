@@ -2,7 +2,7 @@
 
 **Jacob Sussman** · 27 December 2026
 
-[Paper](paper/Arithmetic-Triangle.pdf) · [LaTeX](paper/main.tex) · [Lean statements](arithmetic/Arithmetic.lean) · [Equal-energy examples](arithmetic/Examples.lean) · [Verification instructions](arithmetic/README.md) · [Source map](notes/Sources.md)
+[Full verification target](full/README.md) · [Paper](paper/Arithmetic-Triangle.pdf) · [LaTeX](paper/main.tex) · [Lean statements](arithmetic/Arithmetic.lean) · [Equal-energy examples](arithmetic/Examples.lean) · [Verification instructions](arithmetic/README.md) · [Source map](notes/Sources.md)
 
 OpenAI's [synthetic arithmetic Riemann–Roch formula](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L9476-L9487) leaves an undetermined contribution when three axes form a triangle. The pair energies record squared norms. The missing term also depends on how the three Fourier matrices multiply.
 
@@ -30,9 +30,9 @@ Equivalently $T=E(x*y+z)-E(x*y)-E(z)$. The order of the factors comes from the i
 | Corollary 1.2 | [SACPlus.equalEnergySigns](arithmetic/Examples.lean) | Positive scale, arbitrary prescribed common positive energy |
 | Lemma 4.3 | [Triangle.rigidity](registry/Solution.lean) | Standalone finite-list theorem on an abelian product, using only Mathlib |
 
-The arithmetic proof uses Lean 4.34.1 and [OpenAI's library](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean). The [release replay](checks/modular-replay.txt) covers all 28 modules and the [axiom report](checks/modular-axioms.txt) covers 100 declarations. The [release replay](checks/modular-replay.txt) covers all 28 modules and the [axiom report](checks/modular-axioms.txt) covers 100 declarations. The [release replay](checks/modular-replay.txt) covers all 28 modules and the [axiom report](checks/modular-axioms.txt) covers 100 declarations. The [original replay bundle](checks/verified-original.zip) includes all 28 checked proof modules, input hashes and a 100-declaration axiom report. The [verification record](checks/README.md) distinguishes this run from the modular source edition. Lean checks the formal statements. Readers can compare them to the original question using the [source map](notes/Sources.md).
+The [full target](full/FullChallenge.lean) states both results using only upstream definitions. The [solution](full/FullSolution.lean) proves them together, including absolute convergence and independence of the level. The native proof uses Lean 4.34.1 and [OpenAI's library](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean). The [release replay](checks/modular-replay.txt) covers the 28 supporting modules and the [axiom report](checks/modular-axioms.txt) covers 100 declarations. The [original replay bundle](checks/verified-original.zip) preserves the earlier source edition. See the [verification record](checks/README.md) and [source map](notes/Sources.md).
 
-The [Palomar project](registry/README.md) and [Prove2Me files](prove2me/README.md) concern Lemma 4.3 alone. They make no claim to register the arithmetic application. For venue details see [Publication.md](Publication.md).
+**Registry status.** The only intended submission to either platform is `ArithmeticTriangle.full`. Neither platform has issued a verdict for it. The older [Palomar](registry/README.md) and [Prove2Me](prove2me/README.md) exercises are kept for local tests of Lemma 4.3 only. See the [publication guide](Publication.md).
 
 ## Further reading
 

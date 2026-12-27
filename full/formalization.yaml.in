@@ -1,0 +1,60 @@
+version: "v0.4"
+project:
+  name: "The triangle term in synthetic arithmetic Riemann–Roch"
+  description: >-
+    For every divisor on three axes in a complex satisfying OpenAI's synthetic
+    statistical hypotheses, the Euler characteristic is the scaled forest
+    expression minus the scaled sum of ordered real traces. The sum converges
+    absolutely at each common level and its value is independent of that level.
+    At positive scale, compact nonnegative forward seams of a prescribed common
+    positive energy and poles giving zero adjusted widths realize all three
+    signs. The theorem also specializes to every normalized synthetic system.
+  authors: ["Jacob Sussman"]
+  responsible_maintainers: ["Jacob Sussman"]
+  license: Apache-2.0
+sources:
+  - title: "The triangle term in synthetic arithmetic Riemann–Roch"
+    authors: ["Jacob Sussman"]
+    type: paper
+    id: "paper/main.tex"
+    location: "Theorem 1.1 and Corollary 1.2"
+    relationship: formalizes
+    note: "The proof and exposition were developed together using ChatGPT."
+  - title: "Synthetic arithmetic cohomology I. Construction and Riemann–Roch"
+    authors: ["OpenAI"]
+    type: paper
+    relationship: background
+    id: "https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026"
+    location: "Section 13.9"
+    note: "The triangle question and the synthetic arithmetic framework."
+  - title: "OpenAI synthetic arithmetic cohomology formalization"
+    authors: ["OpenAI"]
+    type: other
+    relationship: background
+    id: "https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD"
+    note: "Defines the systems, Euler characteristic, seams, Fourier matrices and multiplicities. Source reuse is documented in NOTICE."
+classification:
+  arxiv: ["math.NT", "math.CA"]
+  msc2020: ["11M41"]
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI ChatGPT"]
+      framework: "Codex"
+      tool_setup: "Lean 4, Mathlib, leanchecker and local scripts"
+      prompting_notes: "The author directed research, adversarial review, formalization and preparation for public review."
+  notes: "ChatGPT developed arguments, wrote proofs and exposition, and ran local checks."
+status:
+  scope: "The full theorem for Stat and normalized systems supplied as inputs. Excludes construction of those systems and exploratory extensions. The Challenge is a separate statement template."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: ArithmeticTriangle.full
+      file: FullSolution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+review:
+  status: self-assessed
+  notes: "Native Lean proof with local kernel replay. This template requires a compatible project and an approved statement dependency before submission."

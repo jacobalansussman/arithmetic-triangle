@@ -1,6 +1,8 @@
 # One-sided rigidity for ordered mixed differences
 
-The Palomar candidate is exactly **Lemma 4.3** of [the manuscript](../paper/Arithmetic-Triangle.pdf). [Challenge.lean](Challenge.lean) and [Solution.lean](Solution.lean) have the same statement. The Challenge has one deliberate proof hole, the standard Comparator convention. The Solution supplies the complete argument. Its only import is Mathlib.
+**Local regression test only.** Do not submit this lemma separately. The intended result is the [full arithmetic triangle theorem](../full/README.md).
+
+This local example covers **Lemma 4.3** of [the manuscript](../paper/Arithmetic-Triangle.pdf). [Challenge.lean](Challenge.lean) and [Solution.lean](Solution.lean) have the same statement. The Challenge has one deliberate proof hole, the standard Comparator convention. The Solution supplies the complete argument. Its only import is Mathlib.
 
 ## Claim
 

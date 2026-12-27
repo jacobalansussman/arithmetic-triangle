@@ -1,0 +1,18 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+
+Native challenge and solution
+FullChallenge.lean:14:8: warning: declaration uses `sorry`
+replaying FullSolution
+'ArithmeticTriangle.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FullReference.lean:14:8: warning: declaration uses `sorry`
+ArithmeticTriangle.full has the same universe parameters and alpha-equivalent types.
+Local full theorem checks passed.
+
+Native Prove2Me root format test
+Target.lean:13:8: warning: declaration uses `sorry`
+replaying Answer
+The root target and answer types agree.
+'solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Native declaration graph
+wrote 47289 declarations

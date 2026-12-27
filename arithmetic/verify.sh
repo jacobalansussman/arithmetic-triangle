@@ -46,3 +46,6 @@ if "sorryAx" in report:
 print(f"Checked dependencies of {len(entries)} declarations.")
 PY
 echo 'All 28 project modules replayed against their imports.'
+if [[ "${1:-}" == "--full" ]]; then
+  bash "$here/../full/verify.sh"
+fi

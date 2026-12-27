@@ -1,0 +1,6 @@
+{
+  "challenge_module": "FullChallenge",
+  "solution_module": "FullSolution",
+  "theorem_names": ["ArithmeticTriangle.full"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

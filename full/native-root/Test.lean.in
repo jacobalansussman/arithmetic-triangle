@@ -1,0 +1,13 @@
+module
+import Lean
+import Target
+import Answer
+open Lean
+run_meta do
+  let env ← getEnv
+  let some a := env.find? `ArithmeticTriangle.full | throwError "missing target"
+  let some b := env.find? `solution | throwError "missing answer"
+  unless a.levelParams == b.levelParams && Expr.eqv a.type b.type do
+    throwError "type mismatch"
+  logInfo "The root target and answer types agree."
+#print axioms solution

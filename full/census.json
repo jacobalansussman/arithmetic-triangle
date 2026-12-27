@@ -1,0 +1,90 @@
+{
+  "root": "ArithmeticTriangle.full",
+  "graph_rows": 47289,
+  "instance_roots": 922,
+  "statement": {
+    "OpenAI": {
+      "rows": 23101,
+      "modules": 924,
+      "kinds": {
+        "ctor": 710,
+        "def": 6206,
+        "inductive": 654,
+        "opaque": 6,
+        "rec": 86,
+        "theorem": 15439
+      }
+    },
+    "project": {
+      "rows": 0,
+      "modules": 0,
+      "kinds": {}
+    }
+  },
+  "proof": {
+    "OpenAI": {
+      "rows": 25205,
+      "modules": 1026,
+      "kinds": {
+        "ctor": 741,
+        "def": 6555,
+        "inductive": 685,
+        "opaque": 6,
+        "rec": 88,
+        "theorem": 17130
+      }
+    },
+    "project": {
+      "rows": 183,
+      "modules": 29,
+      "kinds": {
+        "ctor": 11,
+        "def": 36,
+        "inductive": 9,
+        "rec": 1,
+        "theorem": 126
+      }
+    }
+  },
+  "proof_and_instances": {
+    "OpenAI": {
+      "rows": 26221,
+      "modules": 1060,
+      "kinds": {
+        "ctor": 812,
+        "def": 6896,
+        "inductive": 741,
+        "opaque": 9,
+        "rec": 123,
+        "theorem": 17640
+      }
+    },
+    "project": {
+      "rows": 183,
+      "modules": 29,
+      "kinds": {
+        "ctor": 11,
+        "def": 36,
+        "inductive": 9,
+        "rec": 1,
+        "theorem": 126
+      }
+    }
+  },
+  "definition_estimate": {
+    "direct_non_mathlib_references": 41,
+    "reached": {
+      "rows": 761,
+      "modules": 95,
+      "kinds": {
+        "ctor": 107,
+        "def": 429,
+        "inductive": 90,
+        "rec": 3,
+        "theorem": 132
+      }
+    },
+    "non_theorem_source_modules": 90,
+    "non_theorem_source_lines": 1745
+  }
+}
