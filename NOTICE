@@ -1,5 +1,6 @@
 The triangle term in synthetic arithmetic Riemann–Roch
-Jacob A. Sussman, 2026
+Copyright 2026 Jacob Sussman
+Licensed under the Apache License, Version 2.0.
 
 OpenAI's Lean library was used at revision 0364b3e06d1c3b91010358658966a9ae79491f15.
 https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean

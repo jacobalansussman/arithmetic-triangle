@@ -13,12 +13,12 @@ project:
     argument in Lemma 4.3 of the companion paper. The arithmetic application uses
     three coordinates. Its separate Lean development uses OpenAI's synthetic
     arithmetic cohomology library and is outside this comparison.
-  authors: ["Jacob A. Sussman"]
-  responsible_maintainers: ["Jacob A. Sussman"]
+  authors: ["Jacob Sussman"]
+  responsible_maintainers: ["Jacob Sussman"]
   license: Apache-2.0
 sources:
   - title: "The triangle term in synthetic arithmetic Riemann–Roch"
-    authors: ["Jacob A. Sussman"]
+    authors: ["Jacob Sussman"]
     type: paper
     id: "paper/main.tex"
     location: "Section 4.1, Lemma 4.3"

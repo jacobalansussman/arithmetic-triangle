@@ -33,4 +33,4 @@ The [recorded local check](../checks/registry.txt) used the pinned Lean 4.37.0 a
 
 The [arithmetic application](../arithmetic/README.md) is a separate development at Lean 4.34.1. It proves the analytic and geometric ingredients needed to apply the three-coordinate case. Its imports include OpenAI's library. Palomar's restricted statement dependencies preclude importing those types directly. The comparator file here tests only the displayed abstract lemma. This result alone establishes no arithmetic formula.
 
-Prepared under the direction of Jacob A. Sussman with substantial research, formalization and writing assistance from ChatGPT.
+Prepared under the direction of Jacob Sussman with substantial research, formalization and writing assistance from ChatGPT.

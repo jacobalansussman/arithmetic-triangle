@@ -14,7 +14,7 @@ Lean 4.37.0 checked the separate [Solution](../registry/Solution.lean). The Chal
 
 ## Release checks
 
-The release check compared the Challenge and Solution statements, the Prove2Me target and answer types, the proof bodies, all file links and the preserved Lean audit. The project metadata template passed the v0.4 JSON Schema.
+The release check compared the Challenge and Solution statements, the Prove2Me target and answer types, the proof bodies, all file links and the preserved Lean audit. The [project metadata](../registry/formalization.yaml) passed the v0.4 JSON Schema.
 
 Every modular proof file compiled with warnings treated as errors. Separate leanchecker processes replayed [all 28 modules](modular-replay.txt) against their imports. The [100-declaration report](modular-axioms.txt) matches the original transcript after removing the module system's printed `@[expose]` annotations. The theorem types, inspected definitions and axiom dependencies agree.
 

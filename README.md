@@ -1,6 +1,6 @@
 # The triangle term in synthetic arithmetic Riemann–Roch
 
-**Jacob A. Sussman** · 27 December 2026
+**Jacob Sussman** · 27 December 2026
 
 [Paper](paper/Arithmetic-Triangle.pdf) · [LaTeX](paper/main.tex) · [Lean statements](arithmetic/Arithmetic.lean) · [Equal-energy examples](arithmetic/Examples.lean) · [Verification instructions](arithmetic/README.md) · [Source map](notes/Sources.md)
 
@@ -45,6 +45,8 @@ python3 notes/redteam.py
 
 The optional numerical diagnostic uses NumPy and mpmath. The [recorded output](notes/spectral.txt) is approximate.
 
-## Attribution
+## Attribution and license
+
+Copyright 2026 Jacob Sussman. This project is licensed under the [Apache License, Version 2.0](LICENSE).
 
 The author directed the research. OpenAI's ChatGPT contributed substantially to proof development, formalization, testing and writing. The OpenAI preprints and software are cited dependencies. No endorsement by OpenAI or a registry is implied. Adapted Lean passages retain the [upstream Apache 2.0 terms](arithmetic/LICENSE-OpenAI). See [NOTICE](NOTICE) for details.

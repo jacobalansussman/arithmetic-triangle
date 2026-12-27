@@ -14,7 +14,7 @@ The triangle term in synthetic arithmetic Riemann–Roch
 
 **Contributor**
 
-Jacob A. Sussman
+Jacob Sussman
 
 **Suggested primary subject**
 
@@ -26,7 +26,7 @@ For a divisor on three axes, the forest formula of synthetic arithmetic cohomolo
 
 **AI disclosure**
 
-Jacob A. Sussman directed the project. OpenAI’s ChatGPT contributed substantially to developing and testing the argument, writing the Lean proofs and preparing the manuscript. The formal statements use definitions from OpenAI’s public library. Mechanical checking does not establish priority or replace a reader’s comparison with the original question.
+Jacob Sussman directed the project. OpenAI’s ChatGPT contributed substantially to developing and testing the argument, writing the Lean proofs and preparing the manuscript. The formal statements use definitions from OpenAI’s public library. Mechanical checking does not establish priority or replace a reader’s comparison with the original question.
 
 **Relation to prior work**
 
@@ -38,9 +38,9 @@ Searches for synthetic arithmetic cohomology, triangle seams, the forest formula
 
 [Submission page](https://submit.palomar-registry.org/) · [Policy](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md) · [Toolchains](https://github.com/PalomarRegistry/PalomarSubmission/blob/main/toolchains.json)
 
-The template [formalization.yaml.example](registry/formalization.yaml.example) passed the v0.4 schema check. Its proposed Apache-2.0 license is pending author selection. There is no license grant for new work in this snapshot. To finalize the project after a choice, include the full chosen license at the repository root, match its SPDX identifier in the template, and save it as `registry/formalization.yaml`. The upstream license applies to upstream material.
+The [project metadata](registry/formalization.yaml) passed the v0.4 schema check. It lists Jacob Sussman as author and responsible maintainer. The declared SPDX identifier, `Apache-2.0`, matches the [repository license](LICENSE).
 
-The entry title is **One-sided rigidity for ordered mixed differences**. Use the full public commit hash, the project directory `registry`, the repository-relative configuration `registry/comparator.json`, and the formalization metadata for that directory. The statement is `Triangle.rigidity` (Lemma 4.3). Confirm the repository license and that the metadata names the same SPDX identifier. A maintainer completes GitHub authentication and the author declaration. Review the automated report before final registration.
+The entry title is **One-sided rigidity for ordered mixed differences**. Use the full public commit hash, the project directory `registry`, the repository-relative configuration `registry/comparator.json`, and the metadata file `registry/formalization.yaml`. The statement is `Triangle.rigidity` (Lemma 4.3). A maintainer completes GitHub authentication and the author declaration. Review the automated report before final registration.
 
 The Challenge dependency rule excludes OpenAI's project modules. The minimum listed version at preparation was 4.35.0-rc2. The arithmetic checkout is 4.34.1. Simply changing its toolchain string or moving the arithmetic assumptions into an opaque definition would not resolve these issues. Keep the larger result linked as independent evidence. The registry guide gives the local test commands.
 
