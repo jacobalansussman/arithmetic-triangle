@@ -1,0 +1,17 @@
+The triangle term in synthetic arithmetic Riemann–Roch
+Jacob A. Sussman, 2026
+
+OpenAI's Lean library was used at revision 0364b3e06d1c3b91010358658966a9ae79491f15.
+https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean
+
+The following files contain adapted portions of the upstream Apache 2.0 work.
+The comments in the Lean files identify the changes.
+
+  Chop and Costs               BSD/P2/Seam/Rigidity
+  FourierProduct               BSD/P2/Amplification/Smooth
+  QuotientAtTop                BSD/SharedCat/QSlotDefs
+  Recenter                     BSD/P2/Synthetic/Stats
+
+The upstream license text is in arithmetic/LICENSE-OpenAI. The third-party
+license is retained in the archive of the originally verified proof as well.
+OpenAI and the submission platforms have not endorsed the new results.

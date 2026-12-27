@@ -1,0 +1,7 @@
+{
+  "theorem_name": "Triangle.rigidity",
+  "preamble": "module\npublic import Mathlib.Analysis.SpecificLimits.Basic\nopen Filter Topology Function\npublic section\n",
+  "formal_statement": "theorem Triangle.rigidity {ι X : Type*} [DecidableEq ι] [AddCommGroup X]\n    (A : ι → X → Prop) (j : ι) (L : List ι) (F : (ι → X) → ℝ)\n    (distinct : L.Nodup) (last : j ∉ L)\n    (forward : ∀ i, i ∈ j :: L → ∀ p : X, ∃ u : ℕ → X,\n      (∀ n, A i (u n)) ∧ ∀ x : ι → X,\n        Tendsto (fun n => F (update x i (p + u n))) atTop (𝓝 0))\n    (backward : ∀ p : X, ∃ v : ℕ → X, (∀ n, A j (v n)) ∧ ∀ x : ι → X,\n        Tendsto (fun n => F (update x j (p - v n))) atTop (𝓝 0))\n    (sign : ∀ steps : List (ι × X), steps.map Prod.fst = L →\n      (∀ t ∈ steps, A t.1 t.2) → ∀ b, A j b → ∀ x : ι → X,\n        let H := steps.foldl (fun f t y => f (update y t.1 (y t.1 + t.2)) - f y) F\n        H (update x j (x j + b)) ≤ H x) :\n    ∀ x, F x = 0 := by sorry\n",
+  "description": "One-sided rigidity for ordered mixed differences. A function on an abelian product vanishes if every listed coordinate has admissible forward shifts that cancel it pointwise for each fixed background, the last coordinate also admits backward cancellation, and the full mixed difference is nonpositive at all bases. The increments depend on the value being cancelled, not on the other coordinates. See Lemma 4.3 in The triangle term in synthetic arithmetic Riemann–Roch by Jacob A. Sussman. Developed with OpenAI ChatGPT.",
+  "env": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

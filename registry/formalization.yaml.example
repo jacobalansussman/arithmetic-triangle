@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "One-sided rigidity for ordered mixed differences"
+  description: >-
+    Let F be a real function on a product of copies of an abelian group. Take any
+    finite nonempty list of distinct coordinates with prescribed sets of admissible
+    increments. Suppose that at each value of a listed coordinate there is a sequence
+    of admissible forward increments along which F tends to zero for every fixed
+    choice of the other coordinates. Require the analogous backward condition only
+    in the last coordinate. If every ordered mixed difference along the list is
+    nonpositive at every base, then F vanishes identically. This is the completion
+    argument in Lemma 4.3 of the companion paper. The arithmetic application uses
+    three coordinates. Its separate Lean development uses OpenAI's synthetic
+    arithmetic cohomology library and is outside this comparison.
+  authors: ["Jacob A. Sussman"]
+  responsible_maintainers: ["Jacob A. Sussman"]
+  license: Apache-2.0
+sources:
+  - title: "The triangle term in synthetic arithmetic Riemann–Roch"
+    authors: ["Jacob A. Sussman"]
+    type: paper
+    id: "paper/main.tex"
+    location: "Section 4.1, Lemma 4.3"
+    relationship: formalizes
+    note: "The proof and exposition were developed together using ChatGPT."
+  - title: "Synthetic arithmetic cohomology I. Construction and Riemann–Roch"
+    authors: ["OpenAI"]
+    type: paper
+    relationship: background
+    id: "https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026"
+    location: "Section 13.9"
+    note: "Motivating triangle question. No arithmetic input enters this abstract proof."
+classification:
+  arxiv: ["math.CA"]
+  msc2020: ["39A70"]
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI ChatGPT"]
+      framework: "Codex"
+      tool_setup: "Lean 4, Mathlib, leanchecker and local scripts"
+      prompting_notes: "The author directed the arithmetic research, adversarial checks, formalization and preparation for public review."
+  notes: >-
+    ChatGPT developed the generalization from the three-coordinate completion
+    argument, wrote the proof and exposition, and performed the reported checks.
+status:
+  scope: "Only Triangle.rigidity in this Comparator project. Challenge contains the deliberate statement hole."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: Triangle.rigidity
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+review:
+  status: self-assessed
+  notes: "Local Lean elaboration, kernel replay and axiom inspection. No independent human review or registry acceptance is claimed."
